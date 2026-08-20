@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<recetario categoria="Sopas">
+  <receta id="S001" sabor="Reconfortante / Salado">
+    <nombre>Sopa de Pollo con Verduras</nombre>
+    <tiempoPreparacion unidad="minutos">45</tiempoPreparacion>
+    <sabor>Reconfortante y Salado</sabor>
+    <ingredientes>
+      <ingrediente cantidad="500" unidad="gramos">Pechuga de pollo desmenuzada</ingrediente>
+      <ingrediente cantidad="2" unidad="unidades">Zanahorias en rodajas</ingrediente>
+      <ingrediente cantidad="2" unidad="unidades">Papas medianas en cubos</ingrediente>
+      <ingrediente cantidad="1" unidad="taza">Fideos para sopa (fideos cabello de ángel)</ingrediente>
+      <ingrediente cantidad="1.5" unidad="litros">Caldo de ave casero</ingrediente>
+    </ingredientes>
+    <instrucciones>
+      <paso numero="1">Llevar a ebullición el caldo de ave en una olla grande.</paso>
+      <paso numero="2">Agregar las zanahorias y las papas; cocinar por 15 minutos.</paso>
+      <paso numero="3">Incorporar el pollo cocido y desmenuzado junto con los fideos.</paso>
+      <paso numero="4">Cocinar durante 8 a 10 minutos más hasta que la pasta esté al dente.</paso>
+    </instrucciones>
+  </receta>
+  <receta id="S002" sabor="Cremoso / Dulzón">
+    <nombre>Crema de Tomate Rostizado</nombre>
+    <tiempoPreparacion unidad="minutos">40</tiempoPreparacion>
+    <sabor>Cremoso con toque de acidez dulce</sabor>
+    <ingredientes>
+      <ingrediente cantidad="1" unidad="kg">Tomates maduros horneados</ingrediente>
+      <ingrediente cantidad="1" unidad="cabeza">Ajo rostizado</ingrediente>
+      <ingrediente cantidad="0.5" unidad="taza">Crema de leche</ingrediente>
+      <ingrediente cantidad="2" unidad="tazas">Caldo de verduras</ingrediente>
+      <ingrediente cantidad="1" unidad="manojo">Albahaca fresca</ingrediente>
+    </ingredientes>
+    <instrucciones>
+      <paso numero="1">Rostizar los tomates y el ajo en el horno a 200°C por 25 minutos.</paso>
+      <paso numero="2">Licuar los tomates y ajos pelados con el caldo de verduras.</paso>
+      <paso numero="3">Verter en una olla, cocinar a fuego medio y agregar la crema de leche.</paso>
+      <paso numero="4">Servir caliente con hojas de albahaca fresca picadas.</paso>
+    </instrucciones>
+  </receta>
+  <receta id="S003" sabor="Picante / Umami">
+    <nombre>Sopa Ramen de Miso</nombre>
+    <tiempoPreparacion unidad="minutos">30</tiempoPreparacion>
+    <sabor>Umami intenso y ligeramente picante</sabor>
+    <ingredientes>
+      <ingrediente cantidad="2" unidad="cucharadas">Pasta de Miso rojo</ingrediente>
+      <ingrediente cantidad="1" unidad="paquete">Fideos Ramen</ingrediente>
+      <ingrediente cantidad="1" unidad="litro">Caldo dashi o vegetal</ingrediente>
+      <ingrediente cantidad="1" unidad="unidad">Huevo marinado hervido</ingrediente>
+      <ingrediente cantidad="50" unidad="gramos">Cebollín fresco en aros</ingrediente>
+    </ingredientes>
+    <instrucciones>
+      <paso numero="1">Calentar el caldo dashi e disolver la pasta de miso con un batidor.</paso>
+      <paso numero="2">Cocinar los fideos ramen en agua hirviendo por separado durante 3 minutos.</paso>
+      <paso numero="3">Servir el caldo en un tazón profundo e incorporar los fideos escurridos.</paso>
+      <paso numero="4">Decorar con medio huevo marinado y cebollín.</paso>
+    </instrucciones>
+  </receta>
+  <receta id="S004" sabor="Ácido / Picante">
+    <nombre>Sopa Tom Yum</nombre>
+    <tiempoPreparacion unidad="minutos">25</tiempoPreparacion>
+    <sabor>Agripicante con notas cítricas</sabor>
+    <ingredientes>
+      <ingrediente cantidad="300" unidad="gramos">Camarones limpios</ingrediente>
+      <ingrediente cantidad="2" unidad="tallos">Hierba de limón (Lemon grass)</ingrediente>
+      <ingrediente cantidad="3" unidad="hojas">Hojas de lima Kaffir</ingrediente>
+      <ingrediente cantidad="2" unidad="cucharadas">Pasta de chile tailandesa</ingrediente>
+      <ingrediente cantidad="150" unidad="gramos">Champiñones cortados</ingrediente>
+    </ingredientes>
+    <instrucciones>
+      <paso numero="1">Hervir el agua con la hierba de limón y las hojas de lima para infusar aroma.</paso>
+      <paso numero="2">Añadir la pasta de chile y los champiñones.</paso>
+      <paso numero="3">Agregar los camarones y cocinar solo durante 3 minutos hasta que estén rosados.</paso>
+      <paso numero="4">Finalizar con jugo de lima y salsa de pescado al gusto.</paso>
+    </instrucciones>
+  </receta>
+  <receta id="S005" sabor="Suave / Dulce de Ahuyama">
+    <nombre>Crema de Zapallo y Jengibre</nombre>
+    <tiempoPreparacion unidad="minutos">35</tiempoPreparacion>
+    <sabor>Suave, dulce y especiado</sabor>
+    <ingredientes>
+      <ingrediente cantidad="800" unidad="gramos">Zapallo / Ahuyama pelada y cortada</ingrediente>
+      <ingrediente cantidad="1" unidad="cucharadita">Jengibre fresco rallado</ingrediente>
+      <ingrediente cantidad="1" unidad="unidad">Cebolla cabezona picada</ingrediente>
+      <ingrediente cantidad="750" unidad="ml">Caldo vegetal</ingrediente>
+      <ingrediente cantidad="100" unidad="ml">Leche de coco</ingrediente>
+    </ingredientes>
+    <instrucciones>
+      <paso numero="1">Sofreír la cebolla con el jengibre rallado en mantequilla.</paso>
+      <paso numero="2">Agregar los trozos de zapallo y el caldo de verduras.</paso>
+      <paso numero="3">Cocinar por 20 minutos hasta que el zapallo esté muy suave.</paso>
+      <paso numero="4">Licuar con la leche de coco hasta obtener una textura tersa.</paso>
+    </instrucciones>
+  </receta>
+</recetario>

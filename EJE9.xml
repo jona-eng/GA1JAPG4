@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogoTarjetasGraficas>
+  <tarjetaGrafica id="GPU-001">
+    <fabricante>NVIDIA</fabricante>
+    <modelo>GeForce RTX 4090</modelo>
+    <memoriaVRAM capacidad="24" tipo="GDDR6X" busWidth="384-bit">24 GB</memoriaVRAM>
+    <resolucionMaxima>7680x4320 (8K UHD)</resolucionMaxima>
+    <puertosDeConexion>
+      <puerto cantidad="1" version="2.1a">HDMI</puerto>
+      <puerto cantidad="3" version="1.4a">DisplayPort</puerto>
+    </puertosDeConexion>
+  </tarjetaGrafica>
+  <tarjetaGrafica id="GPU-002">
+    <fabricante>AMD</fabricante>
+    <modelo>Radeon RX 7900 XTX</modelo>
+    <memoriaVRAM capacidad="24" tipo="GDDR6" busWidth="384-bit">24 GB</memoriaVRAM>
+    <resolucionMaxima>7680x4320 (8K UHD)</resolucionMaxima>
+    <puertosDeConexion>
+      <puerto cantidad="1" version="2.1">HDMI</puerto>
+      <puerto cantidad="2" version="2.1">DisplayPort</puerto>
+      <puerto cantidad="1" version="C">USB Type-C</puerto>
+    </puertosDeConexion>
+  </tarjetaGrafica>
+  <tarjetaGrafica id="GPU-003">
+    <fabricante>NVIDIA</fabricante>
+    <modelo>GeForce RTX 4070 Super</modelo>
+    <memoriaVRAM capacidad="12" tipo="GDDR6X" busWidth="192-bit">12 GB</memoriaVRAM>
+    <resolucionMaxima>7680x4320 (8K UHD)</resolucionMaxima>
+    <puertosDeConexion>
+      <puerto cantidad="1" version="2.1a">HDMI</puerto>
+      <puerto cantidad="3" version="1.4a">DisplayPort</puerto>
+    </puertosDeConexion>
+  </tarjetaGrafica>
+  <tarjetaGrafica id="GPU-004">
+    <fabricante>Intel</fabricante>
+    <modelo>Arc A770</modelo>
+    <memoriaVRAM capacidad="16" tipo="GDDR6" busWidth="256-bit">16 GB</memoriaVRAM>
+    <resolucionMaxima>7680x4320 (8K UHD)</resolucionMaxima>
+    <puertosDeConexion>
+      <puerto cantidad="1" version="2.1">HDMI</puerto>
+      <puerto cantidad="3" version="2.0">DisplayPort</puerto>
+    </puertosDeConexion>
+  </tarjetaGrafica>
+  <tarjetaGrafica id="GPU-005">
+    <fabricante>AMD</fabricante>
+    <modelo>Radeon RX 6700 XT</modelo>
+    <memoriaVRAM capacidad="12" tipo="GDDR6" busWidth="192-bit">12 GB</memoriaVRAM>
+    <resolucionMaxima>7680x4320 (8K UHD)</resolucionMaxima>
+    <puertosDeConexion>
+      <puerto cantidad="1" version="2.1">HDMI</puerto>
+      <puerto cantidad="3" version="1.4n">DisplayPort</puerto>
+    </puertosDeConexion>
+  </tarjetaGrafica>
+</catalogoTarjetasGraficas>

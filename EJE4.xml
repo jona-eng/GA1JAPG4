@@ -1,0 +1,123 @@
+
+<!-- Jonathan Gallardo--> 
+<catalogo>
+  <producto>
+    <!-- Produc 1--> 
+    <nombre>Smartphone XYZ</nombre>
+    <descripcion>Un smartphone avanzado con excelentes características</descripcion>
+    <precio>499.99</precio>
+    <caracteristicas>
+      <caracteristica nombre="Pantala">5.5 pulgadas</caracteristica>
+      <caracteristica nombre="Procesador">Snapdragon 855</caracteristica>
+      <caracteristica nombre="Memoria RAM">6 GB</caracteristica>
+    </caracteristicas>
+  </producto>
+
+  <producto>
+    <!-- producto 2--> 
+    <nombre>Tablet ABC</nombre>
+    <descripcion>Una tablet versátil para el trabajo y el entretenimiento</descripcion>
+    <precio>299.99</precio>
+    <caracteristicas>
+      <caracteristica nombre="Pantalla">10.1 pulgadas</caracteristica>
+      <caracteristica nombre="Procesador">Octa-Core 2.0 GHz</caracteristica>
+      <caracteristica nombre="Memoria interna">128 GB</caracteristica>
+    </caracteristicas>
+  </producto>
+
+  <producto>
+    <!-- Producto 3--> 
+    <nombre>Laptop Pro 15</nombre>
+    <descripcion>Computadora portátil de alto rendimiento para profesionales</descripcion>
+    <precio>1299.00</precio>
+    <caracteristicas>
+      <caracteristica nombre="Pantalla">15.6 pulgadas OLED</caracteristica>
+      <caracteristica nombre="Procesador">Intel Core i7</caracteristica>
+      <caracteristica nombre="Memoria RAM">16 GB</caracteristica>
+    </caracteristicas>
+  </producto>
+
+  <producto>
+    <!-- Producto 4--> 
+    <nombre>Smartwatch Sport</nombre>
+    <descripcion>Reloj inteligente ideal para seguimiento de actividad física</descripcion>
+    <precio>189.50</precio>
+    <caracteristicas>
+      <caracteristica nombre="Batería">Hasta 7 días</caracteristica>
+      <caracteristica nombre="Resistencia al agua">50 metros</caracteristica>
+      <caracteristica nombre="Conectividad">Bluetooth 5.0</caracteristica>
+    </caracteristicas>
+  </producto>
+
+  <producto>
+    <!-- Producto  5--> 
+    <nombre>Auriculares Inalámbricos Noise-Cancel</nombre>
+    <descripcion>Auriculares supraaurales con cancelación activa de ruido</descripcion>
+    <precio>249.99</precio>
+    <caracteristicas>
+      <caracteristica nombre="Autonomía">30 horas</caracteristica>
+      <caracteristica nombre="Cancelación de ruido">Activa (ANC)</caracteristica>
+      <caracteristica nombre="Peso">250 gramos</caracteristica>
+    </caracteristicas>
+  </producto>
+
+  <producto>
+    <!-- Producto 6--> 
+    <nombre>Cámara Mirrorless 4K</nombre>
+    <descripcion>Cámara fotográfica compacta con grabación de video en ultra alta definición</descripcion>
+    <precio>850.00</precio>
+    <caracteristicas>
+      <caracteristica nombre="Resolución">24.2 Megapíxeles</caracteristica>
+      <caracteristica nombre="Sensor">APS-C</caracteristica>
+      <caracteristica nombre="Grabación de video">4K a 60 fps</caracteristica>
+    </caracteristicas>
+  </producto>
+
+  <producto>
+    <!-- Producto  7--> 
+    <nombre>Altavoz Inteligente SoundHome</nombre>
+    <descripcion>Altavoz con asistente de voz integrado y gran calidad de sonido</descripcion>
+    <precio>99.99</precio>
+    <caracteristicas>
+      <caracteristica nombre="Conectividad">Wi-Fi y Bluetooth</caracteristica>
+      <caracteristica nombre="Asistente">Control por voz integrado</caracteristica>
+      <caracteristica nombre="Potencia de sonido">20W RMS</caracteristica>
+    </caracteristicas>
+  </producto>
+
+  <producto>
+    <!-- Producto 8--> 
+    <nombre>Monitor Gamer 27"</nombre>
+    <descripcion>Monitor curvo diseñado para videojuegos con alta tasa de refresco</descripcion>
+    <precio>349.00</precio>
+    <caracteristicas>
+      <caracteristica nombre="Tasa de refresco">165 Hz</caracteristica>
+      <caracteristica nombre="Tiempo de respuesta">1 ms</caracteristica>
+      <caracteristica nombre="Resolución">2560 x 1440 QHD</caracteristica>
+    </caracteristicas>
+  </producto>
+
+  <producto>
+    <!-- Prodcto 9--> 
+    <nombre>Consola de Videojuegos NextGen</nombre>
+    <descripcion>Consola de última generación para juegos en 4K y almacenamiento veloz</descripcion>
+    <precio>499.00</precio>
+    <caracteristicas>
+      <caracteristica nombre="Almacenamiento">1 TB SSD NVMe</caracteristica>
+      <caracteristica nombre="Rendimiento gráfico">12 TFLOPS</caracteristica>
+      <caracteristica nombre="Soporte de video">4K a 120 fps</caracteristica>
+    </caracteristicas>
+  </producto>
+
+  <producto>
+    <!-- Producto 10--> 
+    <nombre>Teclado Mecánico RGB</nombre>
+    <descripcion>Teclado mecánico con retroiluminación personalizable para escribir y jugar</descripcion>
+    <precio>79.99</precio>
+    <caracteristicas>
+      <caracteristica nombre="Tipo de interruptor">Mecánico Red Switch</caracteristica>
+      <caracteristica nombre="Iluminación">RGB 16.8M de colores</caracteristica>
+      <caracteristica nombre="Conexión">Cable USB trenzado extraíble</caracteristica>
+    </caracteristicas>
+  </producto>
+</catalogo>

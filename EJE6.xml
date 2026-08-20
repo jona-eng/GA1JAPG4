@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<recetario categoria="Pasteles">
+  <receta id="P001" dificultad="Fácil">
+    <nombre>Pastel de Chocolate Clásico</nombre>
+    <tiempoCoccion unidad="minutos">45</tiempoCoccion>
+    <nivelDificultad>Fácil</nivelDificultad>
+    <ingredientes>
+      <ingrediente cantidad="2" unidad="tazas">Harina de trigo</ingrediente>
+      <ingrediente cantidad="1.75" unidad="tazas">Azúcar</ingrediente>
+      <ingrediente cantidad="2" unidad="unidades">Huevos grandes</ingrediente>
+      <ingrediente cantidad="1" unidad="taza">Leche entera</ingrediente>
+      <ingrediente cantidad="0.5" unidad="taza">Aceite vegetal</ingrediente>
+      <ingrediente cantidad="1" unidad="taza">Agua hirviendo</ingrediente>
+    </ingredientes>
+    <instrucciones>
+      <paso numero="0">conseguir todos los ingredientes solicitados en lo primero</paso>
+      <paso numero="1">Precalentar el horno a 180°C y enharinar dos moldes redondos.</paso>
+      <paso numero="2">Mezclar los ingredientes secos en un tazón grande.</paso>
+      <paso numero="3">Agregar huevos, leche y aceite; batir a velocidad media por 2 minutos.</paso>
+      <paso numero="4">Añadir el agua hirviendo cuidadosamente a la mezcla fina.</paso>
+      <paso numero="5">Hornear durante 35 a 40 minutos o hasta que al insertar un palillo salga limpio.</paso>
+    </instrucciones>
+  </receta>
+  <receta id="P002" dificultad="Media">
+    <nombre>Pastel Red Velvet</nombre>
+    <tiempoCoccion unidad="minutos">35</tiempoCoccion>
+    <nivelDificultad>Media</nivelDificultad>
+    <ingredientes>
+      <ingrediente cantidad="2.5" unidad="tazas">Harina para pastel</ingrediente>
+      <ingrediente cantidad="1.5" unidad="tazas">Azúcar</ingrediente>
+      <ingrediente cantidad="1" unidad="cucharadita">Bicarbonato de sodio</ingrediente>
+      <ingrediente cantidad="1" unidad="cucharada">Cacao en polvo</ingrediente>
+      <ingrediente cantidad="1" unidad="taza">Suero de leche (buttermilk)</ingrediente>
+      <ingrediente cantidad="2" unidad="cucharadas">Colorante rojo comestible</ingrediente>
+    </ingredientes>
+    <instrucciones>
+      <paso numero="1">Cernir la harina, azúcar, bicarbonato y cacao.</paso>
+      <paso numero="2">Batir los ingredientes líquidos e incorporar los secos paulatinamente.</paso>
+      <paso numero="3">Verter en los moldes y horneare a 175°C durante 30-35 minutos.</paso>
+      <paso numero="4">Dejar enfriar completamente antes de colocar la cobertura de queso crema.</paso>
+    </instrucciones>
+  </receta>
+  <receta id="P003" dificultad="Fácil">
+    <nombre>Pastel de Zanahoria y Nuez</nombre>
+    <tiempoCoccion unidad="minutos">50</tiempoCoccion>
+    <nivelDificultad>Fácil</nivelDificultad>
+    <ingredientes>
+      <ingrediente cantidad="3" unidad="tazas">Zanahoria rallada fina</ingrediente>
+      <ingrediente cantidad="2" unidad="tazas">Harina todo uso</ingrediente>
+      <ingrediente cantidad="1" unidad="taza">Nueces picadas</ingrediente>
+      <ingrediente cantidad="1" unidad="cucharadita">Canela en polvo</ingrediente>
+      <ingrediente cantidad="4" unidad="unidades">Huevos</ingrediente>
+      <ingrediente cantidad="1.25" unidad="tazas">Aceite de girasol</ingrediente>
+    </ingredientes>
+    <instrucciones>
+      <paso numero="1">Batir los huevos con el azúcar y añadir el aceite en forma de hilo.</paso>
+      <paso numero="2">Incorporar la harina con la canela y integrar suavemente.</paso>
+      <paso numero="3">Agregar la zanahoria y las nueces con una espátula.</paso>
+      <paso numero="4">Hornear a 180°C por 50 minutos.</paso>
+    </instrucciones>
+  </receta>
+  <receta id="P004" dificultad="Difícil">
+    <nombre>Pastel Selva Negra</nombre>
+    <tiempoCoccion unidad="minutos">40</tiempoCoccion>
+    <nivelDificultad>Difícil</nivelDificultad>
+    <ingredientes>
+      <ingrediente cantidad="1" unidad="bizcocho">Bizcocho alto de chocolate</ingrediente>
+      <ingrediente cantidad="500" unidad="ml">Crema para batir (nata)</ingrediente>
+      <ingrediente cantidad="300" unidad="gramos">Cerezas en almíbar/Kirsch</ingrediente>
+      <ingrediente cantidad="100" unidad="gramos">Virutas de chocolate negro</ingrediente>
+      <ingrediente cantidad="50" unidad="ml">Licor Kirsch</ingrediente>
+    </ingredientes>
+    <instrucciones>
+      <paso numero="1">Cortar el bizcocho en 3 capas horizontales iguales.</paso>
+      <paso numero="2">Pincelar cada capa con el licor Kirsch.</paso>
+      <paso numero="3">Rellenar con crema batida y cerezas picadas.</paso>
+      <paso numero="4">Decorar el exterior con más crema, cerezas enteras y virutas de chocolate.</paso>
+    </instrucciones>
+  </receta>
+  <receta id="P005" dificultad="Media">
+    <nombre>Pastel Tres Leches</nombre>
+    <tiempoCoccion unidad="minutos">30</tiempoCoccion>
+    <nivelDificultad>Media</nivelDificultad>
+    <ingredientes>
+      <ingrediente cantidad="1.5" unidad="tazas">Harina</ingrediente>
+      <ingrediente cantidad="5" unidad="unidades">Huevos (separados)</ingrediente>
+      <ingrediente cantidad="1" unidad="lata">Leche condensada</ingrediente>
+      <ingrediente cantidad="1" unidad="lata">Leche evaporada</ingrediente>
+      <ingrediente cantidad="1" unidad="taza">Crema de leche</ingrediente>
+      <ingrediente cantidad="1" unidad="cucharadita">Extracto de vainilla</ingrediente>
+    </ingredientes>
+    <instrucciones>
+      <paso numero="1">Batir las claras a punto de nieve e incorporar las yemas y harina con movimientos envolventes.</paso>
+      <paso numero="2">Hornear a 175°C durante 30 minutos.</paso>
+      <paso numero="3">Mezclar las tres leches con la vainilla.</paso>
+      <paso numero="4">Pinchotear el bizcocho tibio y verter la mezcla de leches suavemente hasta absorber.</paso>
+    </instrucciones>
+  </receta>
+</recetario>

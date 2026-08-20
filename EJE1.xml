@@ -1,0 +1,6 @@
+<libro id="14" autor="Jonathan Gallardo"
+  anio="2026" disponible="true">
+  <titulo>Introducción a Amazon Web Services</titulo>
+  <editorial>Editorial Tech</editorial>
+</libro>
+

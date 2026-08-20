@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<recetario categoria="Ensaladas">
+  <receta id="E001" tipo="Plato Principal">
+    <nombre>Ensalada César con Pollo</nombre>
+    <calorias unidad="kcal">480</calorias>
+    <tipoEnsalada>Plato Principal</tipoEnsalada>
+    <ingredientes>
+      <ingrediente cantidad="2" unidad="tazas">Lechuga romana fresca</ingrediente>
+      <ingrediente cantidad="150" unidad="gramos">Pechuga de pollo a la plancha</ingrediente>
+      <ingrediente cantidad="2" unidad="taza">Crutones de pan frito</ingrediente>
+      <ingrediente cantidad="50" unidad="gramos">Queso parmesano en lascas</ingrediente>
+      <ingrediente cantidad="3" unidad="cucharadas">Aderezo César tradicional</ingrediente>
+    </ingredientes>
+    <instrucciones>
+      <paso numero="1">Lavar y trocear la lechuga romana con las manos.</paso>
+      <paso numero="2">Cortar la pechuga de pollo en tiras o cubos.</paso>
+      <paso numero="3">Mezclar la lechuga con el aderezo César en un bol grande.</paso>
+      <paso numero="4">Corona la ensalada con el pollo, los crutones y las lascas de parmesano.</paso>
+    </instrucciones>
+  </receta>
+  <receta id="E002" tipo="Acompañamiento">
+    <nombre>Ensalada Griega Tradicional</nombre>
+    <calorias unidad="kcal">290</calorias>
+    <tipoEnsalada>Acompañamiento</tipoEnsalada>
+    <ingredientes>
+      <ingrediente cantidad="2" unidad="unidades">Tomates maduros en gajos</ingrediente>
+      <ingrediente cantidad="1" unidad="unidad">Pepino cohombro en rodajas</ingrediente>
+      <ingrediente cantidad="100" unidad="gramos">Queso feta en cubos</ingrediente>
+      <ingrediente cantidad="0.25" unidad="taza">Aceitunas Kalamata</ingrediente>
+      <ingrediente cantidad="0.5" unidad="unidad">Cebolla morada en pluma</ingrediente>
+      <ingrediente cantidad="2" unidad="cucharadas">Aceite de oliva virgen extra</ingrediente>
+    </ingredientes>
+    <instrucciones>
+      <paso numero="1">Combinar tomates, pepinos, cebolla y aceitunas en un plato hondo.</paso>
+      <paso numero="2">Colocar los bloques de queso feta por encima.</paso>
+      <paso numero="3">Rociar con aceite de oliva y espolvorear orégano seco al gusto.</paso>
+    </instrucciones>
+  </receta>
+  <receta id="E003" tipo="Entrante / Saludable">
+    <nombre>Ensalada Caprese</nombre>
+    <calorias unidad="kcal">220</calorias>
+    <tipoEnsalada>Entrante</tipoEnsalada>
+    <ingredientes>
+      <ingrediente cantidad="3" unidad="unidades">Tomates perita</ingrediente>
+      <ingrediente cantidad="200" unidad="gramos">Queso mozzarella fresco de búfala</ingrediente>
+      <ingrediente cantidad="1" unidad="manojo">Hojas de albahaca fresca</ingrediente>
+      <ingrediente cantidad="2" unidad="cucharadas">Reducción de vinagre balsámico</ingrediente>
+      <ingrediente cantidad="2" unidad="cucharadas">Aceite de oliva virgen extra</ingrediente>
+    </ingredientes>
+    <instrucciones>
+      <paso numero="1">Cortar el tomate y la mozzarella en rodajas delgadas de grosor similar.</paso>
+      <paso numero="2">Intercalar las rodajas de tomate, mozzarella y hojas de albahaca en una fuente.</paso>
+      <paso numero="3">Sazonar con sal gruesa, pimienta recién molida, aceite de oliva y aceto balsámico.</paso>
+    </instrucciones>
+  </receta>
+  <receta id="E004" tipo="Detox / Fit">
+    <nombre>Ensalada de Quinoa y Aguacate</nombre>
+    <calorias unidad="kcal">350</calorias>
+    <tipoEnsalada>Saludable / Vegana</tipoEnsalada>
+    <ingredientes>
+      <ingrediente cantidad="1" unidad="taza">Quinoa cocida e hidrata</ingrediente>
+      <ingrediente cantidad="1" unidad="unidad">Aguacate picado en cubos</ingrediente>
+      <ingrediente cantidad="1" unidad="taza">Tomates cherry por la mitad</ingrediente>
+      <ingrediente cantidad="0.5" unidad="taza">Maíz tierno desgranado</ingrediente>
+      <ingrediente cantidad="0.25" unidad="taza">Cilantro fresco picado</ingrediente>
+      <ingrediente cantidad="1" unidad="unidad">Jugo de limón verde</ingrediente>
+    </ingredientes>
+    <instrucciones>
+      <paso numero="1">Dejar enfriar la quinoa previamente cocida.</paso>
+      <paso numero="2">Mezclar la quinoa con el maíz, los tomates y el cilantro.</paso>
+      <paso numero="3">Añadir el aguacate suavemente para no deshacerlo.</paso>
+      <paso numero="4">Aderezar con jugo de limón, sal y aceite de oliva.</paso>
+    </instrucciones>
+  </receta>
+  <receta id="E005" tipo="Dulce / Frutal">
+    <nombre>Ensalada Waldorf</nombre>
+    <calorias unidad="kcal">310</calorias>
+    <tipoEnsalada>Gourmet</tipoEnsalada>
+    <ingredientes>
+      <ingrediente cantidad="2" unidad="unidades">Manzanas verdes ácidas</ingrediente>
+      <ingrediente cantidad="1" unidad="taza">Tallo de apio picado en rodajas</ingrediente>
+      <ingrediente cantidad="0.5" unidad="taza">Nueces picadas tostadas</ingrediente>
+      <ingrediente cantidad="0.5" unidad="taza">Uvas verdes sin semilla en mitades</ingrediente>
+      <ingrediente cantidad="3" unidad="cucharadas">Mayonesa ligera o yogur griego</ingrediente>
+    </ingredientes>
+    <instrucciones>
+      <paso numero="1">Cortar las manzanas con piel en cubos pequeños y rociar con limón.</paso>
+      <paso numero="2">En un bol, integrar las manzanas, el apio y las uvas.</paso>
+      <paso numero="3">Aderezar con la mayonesa o yogur.</paso>
+      <paso numero="4">Agregar las nueces antes de servir para mantener la crocancia.</paso>
+    </instrucciones>
+  </receta>
+</recetario>

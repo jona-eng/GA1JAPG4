@@ -1,0 +1,72 @@
+<empleados>
+  <empleado>
+    <nombre>Anthony</nombre>
+    <apellido>Botch</apellido>
+    <edad>17</edad>
+    <departamento>Ventas</departamento>
+    <cargo>Estufdiante </cargo>
+  </empleado>
+  <empleado>
+    <nombre>Carlos</nombre>
+    <apellido>Pirir</apellido>
+    <edad>17</edad>
+    <departamento>Finanzas</departamento>
+    <cargo>estudiante</cargo>
+  </empleado>
+  <empleado>
+    <nombre>Javier</nombre>
+    <apellido>Top</apellido>
+    <edad>17</edad>
+    <departamento>Marketing</departamento>
+    <cargo>Estudiante </cargo>
+  </empleado>
+   <empleado>
+    <nombre>Mario</nombre>
+    <apellido>Tumax</apellido>
+    <edad>18</edad>
+    <departamento>Marketing</departamento>
+    <cargo>Estudiante </cargo>
+  </empleado>
+   <empleado>
+    <nombre>Sarita</nombre>
+    <apellido>Tipaz</apellido>
+    <edad>18</edad>
+    <departamento>Marketing</departamento>
+    <cargo>Estudiante </cargo>
+  </empleado>
+   <empleado>
+    <nombre>Anthoni</nombre>
+    <apellido>Pérez</apellido>
+    <edad>17</edad>
+    <departamento>Marketing</departamento>
+    <cargo>Estudiante </cargo>
+  </empleado>
+   <empleado>
+    <nombre>Chus</nombre>
+    <apellido>Maroqui</apellido>
+    <edad>15</edad>
+    <departamento>Marketing</departamento>
+    <cargo>Estudiante </cargo>
+  </empleado>
+   <empleado>
+    <nombre>Bote</nombre>
+    <apellido>Cano</apellido>
+    <edad>17</edad>
+    <departamento>Marketing</departamento>
+    <cargo>Estudiante </cargo>
+  </empleado>
+   <empleado>
+    <nombre>Andy</nombre>
+    <apellido>Lopez</apellido>
+    <edad>17</edad>
+    <departamento>Marketing</departamento>
+    <cargo>Estudiante </cargo>
+  </empleado>
+   <empleado>
+    <nombre>Moto</nombre>
+    <apellido>Páz</apellido>
+    <edad>17</edad>
+    <departamento>Marketing</departamento>
+    <cargo>Estudiante </cargo>
+  </empleado>
+</empleados>

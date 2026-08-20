@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<portafolioProyectos>
+  <proyecto id="PRJ-2026-01" estado="En Desarrollo">
+    <nombreDelProyecto>Sistema ERP Cloud Empresarial</nombreDelProyecto>
+    <objetivos>
+      <objetivo prioridad="Alta">Centralizar la gestión financiera y operacional de la empresa.</objetivo>
+      <objetivo prioridad="Media">Reducir el tiempo de reporte contable en un 40%.</objetivo>
+    </objetivos>
+    <tecnologiasUtilizadas>
+      <categoria nombre="Backend">
+        <tecnologia version="3.11">Python / FastAPI</tecnologia>
+      </categoria>
+      <categoria nombre="Frontend">
+        <tecnologia version="18.2">React.js</tecnologia>
+      </categoria>
+      <categoria nombre="Base de Datos">
+        <tecnologia version="15.0">PostgreSQL</tecnologia>
+      </categoria>
+      <categoria nombre="Infraestructura">
+        <tecnologia>AWS S3 / Docker / Kubernetes</tecnologia>
+      </categoria>
+    </tecnologiasUtilizadas>
+    <miembrosDelEquipo>
+      <miembro rol="Project Manager">
+        <nombre>María Elena Gómez</nombre>
+        <email>m.gomez@empresa.com</email>
+      </miembro>
+      <miembro rol="Lead Architect">
+        <nombre>Carlos Rodríguez</nombre>
+        <email>c.rodriguez@empresa.com</email>
+      </miembro>
+      <miembro rol="Fullstack Developer">
+        <nombre>Ana Sofía Martínez</nombre>
+        <email>a.martinez@empresa.com</email>
+      </miembro>
+    </miembrosDelEquipo>
+    <fechaDeEntrega>2026-11-30</fechaDeEntrega>
+  </proyecto>
+  <proyecto id="PRJ-2026-02" estado="Fase Final">
+    <nombreDelProyecto>App Móvil de Delivery y Salud</nombreDelProyecto>
+    <objetivos>
+      <objetivo prioridad="Alta">Permitir pedidos inmediatos de comida saludable con cálculo nutricional.</objetivo>
+      <objetivo prioridad="Alta">Soportar más de 100,000 usuarios activos mensuales.</objetivo>
+    </objetivos>
+    <tecnologiasUtilizadas>
+      <categoria nombre="Móvil">
+        <tecnologia version="3.19">Flutter / Dart</tecnologia>
+      </categoria>
+      <categoria nombre="Backend">
+        <tecnologia version="20.0">Node.js / Express</tecnologia>
+      </categoria>
+      <categoria nombre="Base de Datos">
+        <tecnologia version="7.0">MongoDB Atlas</tecnologia>
+      </categoria>
+    </tecnologiasUtilizadas>
+    <miembrosDelEquipo>
+      <miembro rol="Mobile Lead">
+        <nombre>Diego Fernando López</nombre>
+        <email>d.lopez@empresa.com</email>
+      </miembro>
+      <miembro rol="Backend Developer">
+        <nombre>Laura Camila Torres</nombre>
+        <email>l.torres@empresa.com</email>
+      </miembro>
+    </miembrosDelEquipo>
+    <fechaDeEntrega>2026-09-15</fechaDeEntrega>
+  </proyecto>
+  <proyecto id="PRJ-2026-03" estado="Planificación">
+    <nombreDelProyecto>Plataforma SaaS de Automatización con IA</nombreDelProyecto>
+    <objetivos>
+      <objetivo prioridad="Alta">Automatizar flujos de trabajo documentales mediante LLMs.</objetivo>
+    </objetivos>
+    <tecnologiasUtilizadas>
+      <categoria nombre="AI / ML">
+        <tecnologia>LangChain / OpenAI API / PyTorch</tecnologia>
+      </categoria>
+      <categoria nombre="Backend">
+        <tecnologia version="2.0">Rust</tecnologia>
+      </categoria>
+      <categoria nombre="Frontend">
+        <tecnologia version="14.0">Next.js</tecnologia>
+      </categoria>
+    </tecnologiasUtilizadas>
+    <miembrosDelEquipo>
+      <miembro rol="AI Research Engineer">
+        <nombre>Javier Méndez</nombre>
+        <email>j.mendez@empresa.com</email>
+      </miembro>
+      <miembro rol="Frontend Developer">
+        <nombre>Lucía Fernández</nombre>
+        <email>l.fernandez@empresa.com</email>
+      </miembro>
+    </miembrosDelEquipo>
+    <fechaDeEntrega>2027-02-28</fechaDeEntrega>
+  </proyecto>
+  <proyecto id="PRJ-2026-04" estado="En Desarrollo">
+    <nombreDelProyecto>Portal Web de Telemedicina</nombreDelProyecto>
+    <objetivos>
+      <objetivo prioridad="Alta">Conectar pacientes y médicos mediante videollamadas encriptadas End-to-End.</objetivo>
+    </objetivos>
+    <tecnologiasUtilizadas>
+      <categoria nombre="Web Realtime">
+        <tecnologia>WebRTC / Socket.io</tecnologia>
+      </categoria>
+      <categoria nombre="Backend">
+        <tecnologia version="17">Java / Spring Boot</tecnologia>
+      </categoria>
+      <categoria nombre="Frontend">
+        <tecnologia version="16">Angular</tecnologia>
+      </categoria>
+    </tecnologiasUtilizadas>
+    <miembrosDelEquipo>
+      <miembro rol="Security Specialist">
+        <nombre>Roberto Silva</nombre>
+        <email>r.silva@empresa.com</email>
+      </miembro>
+      <miembro rol="Java Developer">
+        <nombre>Andrea Ruiz</nombre>
+        <email>a.ruiz@empresa.com</email>
+      </miembro>
+    </miembrosDelEquipo>
+    <fechaDeEntrega>2026-12-10</fechaDeEntrega>
+  </proyecto>
+  <proyecto id="PRJ-2026-05" estado="Completado">
+    <nombreDelProyecto>Pasarela de Pagos Cripto-Fiat</nombreDelProyecto>
+    <objetivos>
+      <objetivo prioridad="Alta">Procesar pagos multimoneda y criptomonedas en tiempo real de forma segura.</objetivo>
+    </objetivos>
+    <tecnologiasUtilizadas>
+      <categoria nombre="Blockchain">
+        <tecnologia>Solidity / Ethereum Web3.js</tecnologia>
+      </categoria>
+      <categoria nombre="Backend">
+        <tecnologia version="1.21">Go (Golang)</tecnologia>
+      </categoria>
+      <categoria nombre="Base de Datos">
+        <tecnologia>Redis / CockroachDB</tecnologia>
+      </categoria>
+    </tecnologiasUtilizadas>
+    <miembrosDelEquipo>
+      <miembro rol="Blockchain Developer">
+        <nombre>Gabriel Castro</nombre>
+        <email>g.castro@empresa.com</email>
+      </miembro>
+      <miembro rol="DevOps Engineer">
+        <nombre>Patricia Morales</nombre>
+        <email>p.morales@empresa.com</email>
+      </miembro>
+    </miembrosDelEquipo>
+    <fechaDeEntrega>2026-06-30</fechaDeEntrega>
+  </proyecto>
+</portafolioProyectos>
